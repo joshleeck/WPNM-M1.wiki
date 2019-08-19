@@ -1,24 +1,24 @@
 # Day 1
-[Navier-Stokes equations and various approximations, including the hydrostatic, anelastic and Boussinesq approximations](dummy page)
+[Navier-Stokes equations and various approximations, including the hydrostatic, anelastic and Boussinesq approximation](page)
 
-[Linear advection equation, its discretisation in space and time](dummy page)
+[Linear advection equation, its discretisation in space and time](page)
 
 # Day 2
-[Non-linear advection equation and conservation properties](dummy page)
+[Non-linear advection equation and conservation properties](page)
 
-[Primitive equations](dummy page)
+[Primitive equations](page)
 
-[Selecting horizontal and vertical grids](dummy page)
+[Selecting horizontal and vertical grids](page)
 
-[Semi-Lagrangian methods](dummy page)
+[Semi-Lagrangian methods](page)
 
 # Day 3
-[Semi-implicit time-stepping and elliptic solvers](dummy page)
+[Semi-implicit time-stepping and elliptic solvers](page)
 
 # Day 4
-[Treatment of lateral and upper boundary conditions in limited area models](dummy page)
+[Treatment of lateral and upper boundary conditions in limited area models](page)
 
-[Spectral methods](dummy page)
+[Spectral methods](page)
 
 # Day 5
-[Plenary session](dummy page)
+[Plenary session](page)
