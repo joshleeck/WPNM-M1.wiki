@@ -1,5 +1,5 @@
 # Day 1
-1. [Navier-Stokes equations and various approximations, including the hydrostatic, anelastic and Boussinesq approximation](page)
+1. [Navier-Stokes equations with the hydrostatic, anelastic and Boussinesq approximations](page)
 
 2. [Linear advection equation, its discretisation in space and time](page)
 
@@ -8,7 +8,7 @@
 
 4. [Primitive equations](page)
 
-5. [Selecting horizontal and vertical grids](page)
+5. [Selecting horizontal and vertical grids, staggered grids and vertical discretisation](page)
 
 6. [Semi-Lagrangian methods](page)
 
@@ -21,4 +21,4 @@
 9. [Spectral methods](page)
 
 # Day 5
-10. [Plenary session](page)
+10. [Plenary session on future NWP efforts](page)
