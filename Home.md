@@ -4,8 +4,6 @@
 
 ## Singapore, 18 - 22 November 2019
 
-### Workshop Programme
-
 ### Background
 Numerical weather prediction (NWP) is an important tool used by National Meteorological and Hydrological Services (NMHS) to deliver accurate and timely weather predictions. Outputs from global and regional numerical models are often used for nowcasting, medium-range and seasonal forecasts. The accuracy of the forecasts relies strongly on effective design, implementation and evaluation of these numerical models. These further require an in-depth understanding of the models’ conceptualisation and limitations. 
 
