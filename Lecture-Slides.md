@@ -22,3 +22,16 @@
 
 ## Day 5
 10. [Plenary session on future NWP efforts](page)
+
+## Miscellaneous
+[Workshop overview and objectives](page)
+
+[NWP efforts in Singapore and the UM partnership](page)
+
+[Introduction to the 1D linear advection model](page)
+
+[Introduction to the 2D shallow water model](page)
+
+[Plenary session 1](page)
+
+[Plenary session 2](page)
