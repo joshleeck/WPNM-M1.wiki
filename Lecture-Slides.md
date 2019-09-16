@@ -1,9 +1,9 @@
-# Day 1
+## Day 1
 1. [Navier-Stokes equations with the hydrostatic, anelastic and Boussinesq approximations](page)
 
 2. [Linear advection equation, its discretisation in space and time](page)
 
-# Day 2
+## Day 2
 3. [Non-linear advection equation and conservation properties](page)
 
 4. [Primitive equations](page)
@@ -12,13 +12,13 @@
 
 6. [Semi-Lagrangian methods](https://drive.google.com/open?id=1NrTuM9B4YPZtBe5PujtFBwjqGrJ7pOHS)
 
-# Day 3
+## Day 3
 7. [Semi-implicit time-stepping and elliptic solvers](page)
 
-# Day 4
+## Day 4
 8. [Treatment of lateral and upper boundary conditions in limited area models](page)
 
 9. [Spectral methods](page)
 
-# Day 5
+## Day 5
 10. [Plenary session on future NWP efforts](page)
