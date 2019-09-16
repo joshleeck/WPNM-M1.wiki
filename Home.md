@@ -23,7 +23,7 @@ An initial assessment of the training needs was performed in collaboration with 
 
 (d) Predictability.
 
-The first module of WPNM (WPNM-M1) will cover governing equations and numerical methods.
+The first module of WPNM (WPNM-M1) will cover "Governing equations and numerical methods".
 
 ### Registration
 Participation is **by invitation only** through nominations by Director-Generals of ASEAN National Meteorological and Hydrological Services (NMHS). Registration will be confirmed by email to the nominees.
