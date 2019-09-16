@@ -1,4 +1,4 @@
-![test](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjbpaunpdTkAhWm73MBHWZ-DvgQjRx6BAgBEAQ&url=http%3A%2F%2Fasmc.asean.org%2F&psig=AOvVaw2XwxLpUtLEZCgN7wmNJ_0s&ust=1568687188029183)
+![](http://asmc.asean.org/wp-content/themes/asmctheme/assets/img/asean-logo.png)
 
 # **Weather Prediction by Numerical Methods Module 1 (WPNM-M1)**
 
