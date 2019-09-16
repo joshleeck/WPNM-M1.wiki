@@ -1,4 +1,4 @@
-[[C:/Users/Joshua/Desktop/Logos.png]]
+![](https://github.com/joshleeck/WPNM-M1/blob/master/Logos.png)
 
 # **Weather Prediction by Numerical Methods Module 1 (WPNM-M1)**
 
