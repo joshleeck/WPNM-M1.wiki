@@ -14,9 +14,13 @@ Numerical weather prediction (NWP) is an important tool used by National Meteoro
 While there have been recent developments in NWP capability in the ASEAN region, capability building courses on NWP are still much needed. ASEAN Specialised Meteorological Centre (ASMC) had proposed at the 40th Meeting of the ASEAN Sub-Committee on Meteorology and Geophysics (ASCMG40) held in May 2018 to conduct a training course on NWP and the proposal was well-received. The Meeting welcomed ASMC’s offer to deliver such capability building courses on NWP. Weather Prediction by Numerical Methods (WPNM) was conceptualised as part of ASMC 5-year Regional Capability Building Programme for the ASEAN region.
 
 An initial assessment of the training needs was performed in collaboration with NMHS through a questionnaire. The proposed modules of WPNM are designed to cover the basic aspects of NWP; they are:   
+
 (a) Governing equations and numerical methods; 
+
 (b) Physical parametrisations; 
+
 (c) Data assimilation; and 
+
 (d) Predictability.
 
 The first module of WPNM (WPNM-M1) will cover governing equations and numerical methods.
