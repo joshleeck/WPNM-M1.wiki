@@ -21,7 +21,9 @@
 9. [Spectral methods](page)
 
 ## Day 5
-10. [Plenary session on future NWP efforts](page)
+10. [Plenary session on discussion of results from hands-on practical](page)
+
+11. [Plenary session on future NWP efforts](page)
 
 ## Miscellaneous
 [Workshop overview and objectives](page)
@@ -31,7 +33,3 @@
 [Introduction to the 1D linear advection model](page)
 
 [Introduction to the 2D shallow water model](page)
-
-[Plenary session 1](page)
-
-[Plenary session 2](page)
