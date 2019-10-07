@@ -8,7 +8,7 @@
 
 4. [Primitive equations](page)
 
-5. [Selecting horizontal and vertical grids, staggered grids and vertical discretisation](page)
+5. [Selecting horizontal and vertical grids, staggered grids and vertical discretisation](https://drive.google.com/open?id=1lXLOCcNjOEwHnurJORBnk_eFEDwEw966)
 
 6. [Semi-Lagrangian methods](https://drive.google.com/open?id=1NrTuM9B4YPZtBe5PujtFBwjqGrJ7pOHS)
 
