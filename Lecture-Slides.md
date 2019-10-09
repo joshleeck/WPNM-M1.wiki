@@ -30,6 +30,6 @@
 
 [NWP efforts in Singapore and the UM partnership](page)
 
-[Introduction to the 1D linear advection model](page)
+[Introduction to the 1D linear advection model](https://drive.google.com/open?id=1r5WiBXAy1-F_z-xoqUzFLuz3gX9EZ99z)
 
 [Introduction to the 2D shallow water model](page)
