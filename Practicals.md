@@ -1,13 +1,7 @@
 # Practical Worksheets
-[Day 1](page)
+[Practical Sheet 1](https://drive.google.com/open?id=1qbnW0jCWpw4Ek2XVfSusgd32eZzrXszh)
 
-[Day 2](page)
-
-[Day 3](page)
-
-[Day 4](page)
-
-[Day 5](page)
+[Practical Sheet 2](page)
 
 # Source code for simplified models
 [1-D linear advection model](https://github.com/joshleeck/WPNM-M1/tree/master/1D%20Linear%20Advection%20Model)
