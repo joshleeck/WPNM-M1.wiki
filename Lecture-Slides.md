@@ -10,7 +10,7 @@
 
 5. [Selecting horizontal and vertical grids, staggered grids and vertical discretisation](https://drive.google.com/open?id=1lXLOCcNjOEwHnurJORBnk_eFEDwEw966)
 
-6. [Semi-Lagrangian methods](https://drive.google.com/open?id=1NrTuM9B4YPZtBe5PujtFBwjqGrJ7pOHS)
+6. [Semi-Lagrangian methods](https://drive.google.com/open?id=1aJUD9E85hE9s5kURHwYZuF46NENa8QGB)
 
 ## Day 3
 7. [Semi-implicit time-stepping and elliptic solvers](https://drive.google.com/open?id=13cflp78WFtyoMTGCfz94yZxmJJMkeEne)
