@@ -21,9 +21,9 @@
 9. [Spectral methods](page)
 
 ## Day 5
-10. [Plenary session on discussion of results from hands-on practical](page)
+10. [Plenary session: Recap of topics covered and relevance to NWP models](page)
 
-11. [Plenary session on future NWP efforts](page)
+11. [Plenary session: Discussion of future NWP efforts in the region](page)
 
 ## Miscellaneous
 [Workshop overview and objectives](page)
