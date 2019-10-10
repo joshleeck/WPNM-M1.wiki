@@ -1,5 +1,5 @@
 ## Day 1
-1. [Navier-Stokes equations with the hydrostatic, anelastic and Boussinesq approximations](page)
+1. [Navier-Stokes equations with the hydrostatic, anelastic and Boussinesq approximations](https://drive.google.com/file/d/1poFD0_yHO4TUc7c4ES4e9slWULsvB6Oo/view?usp=sharing)
 
 2. [Linear advection equation, its discretisation in space and time](page)
 
@@ -18,7 +18,7 @@
 ## Day 4
 8. [Treatment of lateral and upper boundary conditions in limited area models](page)
 
-9. [Spectral methods](page)
+9. [Spectral methods](https://drive.google.com/open?id=1FjlhNt9P52ItCG1MkiftUFVoZP0VqDcu)
 
 ## Day 5
 10. [Plenary session: Recap of topics covered and relevance to NWP models](page)
