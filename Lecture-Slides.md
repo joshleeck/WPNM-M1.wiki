@@ -32,4 +32,4 @@
 
 [Introduction to the 1-D linear advection model](https://drive.google.com/open?id=1r5WiBXAy1-F_z-xoqUzFLuz3gX9EZ99z)
 
-[Introduction to the 2-D shallow water model](page)
+[Introduction to the 2-D shallow water model](https://drive.google.com/open?id=1MHG52tSEr6tmdZY6vezdGxSVgJsqA5Fq)
