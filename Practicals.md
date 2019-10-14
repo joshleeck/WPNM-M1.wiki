@@ -1,7 +1,7 @@
 # Practical Worksheets
 [Practical Sheet 1](https://drive.google.com/open?id=1qbnW0jCWpw4Ek2XVfSusgd32eZzrXszh)
 
-[Practical Sheet 2](page)
+[Practical Sheet 2](https://drive.google.com/open?id=188M18qxaru_VCeBJgt8EbnpJKLTWklAO)
 
 # Source code for simplified models
 [1-D linear advection model](https://github.com/joshleeck/WPNM-M1/tree/master/1D%20Linear%20Advection%20Model)
