@@ -4,7 +4,7 @@
 2. [Linear advection equation, its discretisation in space and time](page)
 
 ## Day 2
-3. [Non-linear advection equation and conservation properties](page)
+3. [Non-linear advection equation and conservation properties](https://drive.google.com/open?id=156HijQh7VUvLN35HcSYy3V6pPzChJBPr)
 
 4. [Primitive equations](page)
 
