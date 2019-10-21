@@ -1,7 +1,7 @@
 ## Day 1
 1. [Navier-Stokes equations with the hydrostatic, anelastic and Boussinesq approximations](https://drive.google.com/file/d/1poFD0_yHO4TUc7c4ES4e9slWULsvB6Oo/view?usp=sharing)
 
-2. [Linear advection equation, its discretisation in space and time](page)
+2. [Linear advection equation, its discretisation in space and time](https://drive.google.com/open?id=1UspNQGcey2WZQJg9MlGnLiYjr_YyNWSN)
 
 ## Day 2
 3. [Non-linear advection equation and conservation properties](https://drive.google.com/open?id=156HijQh7VUvLN35HcSYy3V6pPzChJBPr)
