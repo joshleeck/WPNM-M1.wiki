@@ -16,7 +16,7 @@
 7. [Semi-implicit time-stepping and elliptic solvers](https://drive.google.com/open?id=13cflp78WFtyoMTGCfz94yZxmJJMkeEne)
 
 ## Day 4
-8. [Treatment of lateral and upper boundary conditions in limited area models](page)
+8. [Treatment of lateral and upper boundary conditions in limited area models](https://drive.google.com/open?id=1aSPmpxWYC5b47GGi03dmxad1_SCcmpeq)
 
 9. [Spectral methods](https://drive.google.com/open?id=1FjlhNt9P52ItCG1MkiftUFVoZP0VqDcu)
 
