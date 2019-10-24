@@ -21,7 +21,7 @@
 9. [Spectral methods](https://drive.google.com/open?id=1FjlhNt9P52ItCG1MkiftUFVoZP0VqDcu)
 
 ## Day 5
-10. [Plenary session: Recap of topics covered and relevance to NWP models](page)
+10. [Plenary session: Recap of topics covered and relevance to NWP models](https://drive.google.com/open?id=1LaWFFo_Ho_-E9QyvcP6AtQpD0B8cfBps)
 
 11. [Plenary session: Discussion of future NWP efforts in the region](page)
 
