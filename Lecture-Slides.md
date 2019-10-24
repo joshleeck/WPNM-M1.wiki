@@ -6,7 +6,7 @@
 ## Day 2
 3. [Non-linear advection equation and conservation properties](https://drive.google.com/open?id=156HijQh7VUvLN35HcSYy3V6pPzChJBPr)
 
-4. [Primitive equations](page)
+4. [Primitive equations](https://drive.google.com/open?id=1wm2Kou6Uw0bSn6HQ2ThJLM2tIDPXUN4E)
 
 5. [Selecting horizontal and vertical grids, staggered grids and vertical discretisation](https://drive.google.com/open?id=1lXLOCcNjOEwHnurJORBnk_eFEDwEw966)
 
