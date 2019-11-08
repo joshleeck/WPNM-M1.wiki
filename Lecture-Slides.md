@@ -28,7 +28,7 @@
 ## Miscellaneous
 [Workshop overview and objectives](page)
 
-[NWP efforts in Singapore and the UM partnership](page)
+[NWP efforts in Singapore and the UM partnership](https://drive.google.com/open?id=1PhpixhPbthntMbcHLHQqUsqVJmMv8ioe)
 
 [Introduction to the 1-D linear advection model](https://drive.google.com/open?id=1r5WiBXAy1-F_z-xoqUzFLuz3gX9EZ99z)
 
