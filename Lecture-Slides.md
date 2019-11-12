@@ -26,7 +26,7 @@
 11. [Plenary session: Discussion of future NWP efforts in the region](page)
 
 ## Miscellaneous
-[Workshop overview and objectives](page)
+[Workshop overview and objectives](https://drive.google.com/open?id=1baKUVv5M02JEzF-ivMnKsne5CK9DaZDq)
 
 [NWP efforts in Singapore and the UM partnership](https://drive.google.com/open?id=1PhpixhPbthntMbcHLHQqUsqVJmMv8ioe)
 
