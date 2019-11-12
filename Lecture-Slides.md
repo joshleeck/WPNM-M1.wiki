@@ -23,7 +23,7 @@
 ## Day 5
 10. [Plenary session: Recap of topics covered and relevance to NWP models](https://drive.google.com/open?id=1LaWFFo_Ho_-E9QyvcP6AtQpD0B8cfBps)
 
-11. [Plenary session: Discussion of future NWP efforts in the region](page)
+11. [Plenary session: Discussion of future NWP efforts in the region](https://drive.google.com/open?id=1sVVYPGTkns914fsxqPEVzWZJ3Tam5RsR)
 
 ## Miscellaneous
 [Workshop overview and objectives](https://drive.google.com/open?id=1baKUVv5M02JEzF-ivMnKsne5CK9DaZDq)
