@@ -13,7 +13,7 @@
 6. [Semi-Lagrangian methods](https://drive.google.com/open?id=1aJUD9E85hE9s5kURHwYZuF46NENa8QGB)
 
 ## Day 3
-7. [Semi-implicit time-stepping and elliptic solvers](https://drive.google.com/open?id=13cflp78WFtyoMTGCfz94yZxmJJMkeEne)
+7. [Semi-implicit time-stepping and elliptic solvers](https://drive.google.com/open?id=1VTIlhYlL0OjMQ6DL77OvhdGhSXxMJbMu)
 
 ## Day 4
 8. [Treatment of boundary conditions in limited area models](https://drive.google.com/open?id=1wjhcCLqnoGfmnJ4AaMyj1hLHCM5MyUXq)
