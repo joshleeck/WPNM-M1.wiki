@@ -17,6 +17,7 @@
 
 ## Day 4
 8. [Treatment of boundary conditions in limited area models](https://drive.google.com/open?id=1wjhcCLqnoGfmnJ4AaMyj1hLHCM5MyUXq)
+[Animations](https://drive.google.com/open?id=1CNK7ffOJl4OqrJkx7skfj1drBdnBYEjz)
 
 ## Day 5
 9. [Spectral methods](https://drive.google.com/open?id=1FjlhNt9P52ItCG1MkiftUFVoZP0VqDcu)
